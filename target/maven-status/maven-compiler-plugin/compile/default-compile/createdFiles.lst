@@ -1,0 +1,8 @@
+com\forms\resolver\customer\CustomerResolverApplication.class
+com\forms\resolver\customer\dto\FieldResolutionRequest$FieldResolutionRequestBuilder.class
+com\forms\resolver\customer\service\CustomerResolverService.class
+com\forms\resolver\customer\controller\CustomerResolverController.class
+com\forms\resolver\customer\service\CustomerResolverServiceImpl.class
+com\forms\resolver\customer\dto\FieldResolutionResponse$FieldResolutionResponseBuilder.class
+com\forms\resolver\customer\dto\FieldResolutionResponse.class
+com\forms\resolver\customer\dto\FieldResolutionRequest.class
